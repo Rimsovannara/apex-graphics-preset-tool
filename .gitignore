@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+backups/
+.operation.lock/
+.scratch.*/
+verification.json
+test-results.json
+*.apk
+*.so
+*.obb
+*.pak
+*.log
+*.png
